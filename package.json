@@ -3,7 +3,8 @@
     "displayName": "Grey Out Files",
     "description": "Greys out configurable files in the explorer.",
     "version": "0.0.1",
-    "publisher": "francisco-fernandes",
+    "publisher": "FranciscoBrilhanteFernandes",
+    "repository": "https://github.com/FranciscoBrilhante/vs_extension_grey_out_files",
     "engines": {
         "vscode": "^1.100.0"
     },
@@ -47,7 +48,8 @@
         }
     },
     "scripts": {
-        "compile": "tsc -p ."
+        "compile": "tsc -p .",
+        "package": "tsc -p . && vsce package"
     },
     "dependencies": {
         "glob-to-regexp": "^0.4.1"
