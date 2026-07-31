@@ -15,6 +15,7 @@
         "onStartupFinished"
     ],
     "main": "./out/src/extension.js",
+    "icon": "./icon.png",
     "contributes": {
         "configuration": {
             "title": "Grey Files",
